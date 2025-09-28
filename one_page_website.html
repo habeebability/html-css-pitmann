@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dog Space</title>
+  
+</head>
+<body>
+
+  <!-- Navigation with bookmarks -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+    <a href="#videos">Videos</a>
+  </nav>
+
+  <!-- Home Section -->
+  <header id="home">
+    <h1>Welcome to dog Website</h1>
+    <p>This is a simple website that displays some gallery of dogs.</p>
+  </header>
+
+  <!-- Gallery Section with Images -->
+  <section id="gallery">
+    <h2>Gallery</h2>
+    <p>Here are some Dog images:</p>
+    <img src="img/dog1.jpg" alt="Dog 1" style="width: 30vw;">
+    <img src="img/dog2.jpg" alt="Dog 2" style="width: 30vw;">
+     <img src="img/dog3.jpg" alt="Dog 3" style="width: 30vw;">
+  </section>
+
+  <!-- Contact Form Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form action="#" method="post">
+        <div>
+            <label for="name">Name: </label>
+            <input type="text" name="name" placeholder="Your Name" required>
+        </div> <br>
+        <div>
+            <label for="email">Email: </label>
+            <input type="email" name="email" placeholder="Your Email" required>
+        </div> <br>
+        <div>
+            <label for="message">Message: </label>
+            <textarea name="message" placeholder="Your Message" rows="5" required></textarea>
+        </div> <br>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Video Section -->
+  <section id="videos">
+    <h2>Watch Our Video</h2>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/R74eJFUUPnk?si=TMdopfadeiuxZRl4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer">
+    <p>&copy; 2025 My Website | All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
